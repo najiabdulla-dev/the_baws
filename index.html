@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE BAWS - The Black And White Store</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffffff",
+                        "background-light": "#000000",
+                        "background-dark": "#000000",
+                        "accent": "#1a1a1a",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #000000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light text-white font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light">
+<!-- Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-black/90 backdrop-blur-md">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-2">
+<div class="bg-white p-1">
+<span class="material-symbols-outlined text-black text-2xl">grid_view</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tighter text-white uppercase">The Baws</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold uppercase tracking-widest text-white hover:opacity-70 transition-opacity" href="#">Home</a>
+<a class="text-sm font-semibold uppercase tracking-widest text-white hover:opacity-70 transition-opacity" href="categori.html">Categories</a>
+<a class="text-sm font-semibold uppercase tracking-widest text-white hover:opacity-70 transition-opacity" href="#">Editorial</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-white/10 rounded-full px-4 py-2">
+<span class="material-symbols-outlined text-slate-400 text-lg">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-500 text-white" placeholder="Search collection..." type="text"/>
+</div>
+<button class="relative p-1">
+<span class="material-symbols-outlined text-white">shopping_bag</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-white text-[10px] font-bold text-black">2</span>
+</button>
+<button class="p-1">
+<span class="material-symbols-outlined text-white">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full">
+<div class="grid lg:grid-cols-2 items-stretch min-h-[85vh]">
+<div class="flex flex-col justify-center px-6 py-20 lg:px-20 bg-[#0a0a0a]">
+<div class="max-w-xl">
+<span class="inline-block px-3 py-1 mb-6 text-xs font-bold tracking-[0.2em] uppercase bg-white text-black">New Arrival</span>
+<h1 class="text-6xl md:text-8xl font-black leading-none tracking-tighter text-white uppercase mb-4">
+                            THE <br/>BAWS
+                        </h1>
+<p class="text-lg font-medium text-slate-400 mb-8 uppercase tracking-widest">by ffool store</p>
+<p class="text-slate-400 max-w-md mb-10 leading-relaxed">
+                            Defining the intersection of minimalism and luxury. A curated monochrome collection for those who speak through silence.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-white text-black px-10 py-4 font-bold uppercase tracking-widest text-sm hover:bg-slate-200 transition-colors">
+                                Shop Collection
+                            </button>
+<button class="border border-white text-white px-10 py-4 font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-black transition-all">
+                                Lookbook
+                            </button>
+</div>
+</div>
+</div>
+<div class="relative h-96 lg:h-auto overflow-hidden">
+<img alt="Featured monochrome editorial fashion shoot" class="absolute inset-0 h-full w-full object-cover grayscale brightness-75" data-alt="Editorial fashion photography in high contrast black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq1n04l_doyFyRBHQ7j-9DZuc62pWgX05-pQJuYEdZwNBhaddtAgGPkBkULBJaM1oQmAGS627x-7ZNeJAhwHjoxRYJ_PgOzWRq_hlQFDxUvCb_sLvB99wvBY9vHfMwOpnCbzomCk8UlPSfDW6aJR6lP2BuuPCZrFOPq98duZ_HVYm1t1kUcsZWUc7zrLSEVWScoubpea_u51vjYoST1o3bo1qwov_oPFNSlxAtpNnpqRGR7BsZqu40HZvNeabNMJF8oseD4Y0pn0U"/>
+</div>
+</div>
+</section>
+<!-- Featured Collection -->
+<section class="mx-auto max-w-7xl px-6 py-24 lg:px-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="text-4xl font-extrabold uppercase tracking-tighter text-white">Featured Collection</h2>
+<div class="h-1 w-20 bg-white mt-4"></div>
+</div>
+<a class="text-sm font-bold uppercase tracking-widest flex items-center gap-2 group text-white" href="#">
+                    View all products
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-zinc-900 mb-4">
+<img alt="Monochrome Oversized Hoodie" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 grayscale" data-alt="Minimalist black oversized hoodie on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0kiXimV3nOgmzoeMugpdc9N6PtmRhk5zIk_yoqMoC3EUz-2Gvy7JToL9e3BoMEovmb3fi8FoieqDlYye4P0ZrO6BbKPRkJeA3CA_R-Nbeb5hpTaeAeEg1Q5kFUGyBWZYPpcVT9OGhr6YnaPE4Sp6pgJL55--gGSDl1zIEg5YKE2lyy_jsg78R3IChlT1IPZtiftCEHLI180ZznJK8luCZ3XuAHjSM9EIzHLigNuYACIARGoxfcIRFXAqOEsXQAsaVjnze5MzKSHg"/>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-tight text-white mb-1">Architectural Hoodie</h3>
+<p class="text-xs font-medium text-slate-500 tracking-widest uppercase mb-2">Noir Collection</p>
+<p class="text-sm font-bold text-white">$145.00</p>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-zinc-900 mb-4">
+<img alt="White Structured Jacket" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 grayscale" data-alt="High fashion white structured blazer for men" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbiJvp7UoRjjrRk-0aaFup25b7eoqe1ozYEWZrcrRbYm35Y-o5Ah7GlxifCzSfG574pQFUWtBj_xo8fuav-sh6sZfhZhZ_Ng_N3ckDIJv0cx5x8qWLAxk-lJfUwzkWcF37f6TednoCtoSDP2UH8q73rgVP_SvmQdJgLfTJpm1YELPa27lHlx-VblYVMajpyKSccVkL_IZHqr744vZrS6z5ZXFOF5El5ez128CnSoHY14r2cKD8DJTtJ8bTtywqr4GcWr08Kga8SH0"/>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-tight text-white mb-1">Canvas Structure Jacket</h3>
+<p class="text-xs font-medium text-slate-500 tracking-widest uppercase mb-2">Blanc Series</p>
+<p class="text-sm font-bold text-white">$295.00</p>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-zinc-900 mb-4">
+<img alt="Graphite Tailored Trousers" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 grayscale" data-alt="Modern tailored black trousers with subtle texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr8qVSnU2PcoZWftxyct5DdQXmk3Tub6Q2biYvWSpdSwjthPbDbCTh1Seuf0YH69c4HVjTTuhPtXdIlq4UMM4snS8DUn9f_Zf6Wc7yPZhq22mZxQW9zhZYW0tHcJ8k787nLeByek6upRCyrJyYWgF6Z_RqIRUaICeC9FclxOGHssfOqv3iiqV-VbPheZJE_iYM3WyXcy7_-yG_xeIFMrpVCj2rkkjNRMQ1okO5TXFpN9JrwArznqyLOtAkeFex6zmJ0hGpX5PrbJo"/>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-tight text-white mb-1">Shadow Pleat Trousers</h3>
+<p class="text-xs font-medium text-slate-500 tracking-widest uppercase mb-2">Essential Line</p>
+<p class="text-sm font-bold text-white">$180.00</p>
+</div>
+<!-- Product 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-zinc-900 mb-4">
+<img alt="Asymmetric White Tee" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 grayscale" data-alt="Minimalist asymmetric hem white t-shirt on model" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWPBdYKE0CWrHmqesjvJr6H4gl2laMvz9yIRFDU7G6P3AGooButMFbRBsu9qTh7BmNOLEiIjvkyr9pkcTkwRnzyL1xl4Tai2ip_7I6r6QI2WX8irDuCg9_vb4QI8XW4-q9CZrP7HsL-o4Yn__mG_GlvINxylfe5cv03u6tmxf3-_-f755yIP7XSb5Np5VKwn7Ybesg-xKfCgi2wzwznYC1P1cDDDY6i3Tzx3iXh7twmyb230VvMrnT-Pdl4uXKF2mbmlS-evKiFnw"/>
+</div>
+<h3 class="text-sm font-bold uppercase tracking-tight text-white mb-1">Drape Tee 01</h3>
+<p class="text-xs font-medium text-slate-500 tracking-widest uppercase mb-2">Core Collection</p>
+<p class="text-sm font-bold text-white">$65.00</p>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-white py-24 px-6">
+<div class="mx-auto max-w-3xl text-center">
+<h2 class="text-3xl md:text-5xl font-extrabold text-black uppercase tracking-tighter mb-6">Join the community</h2>
+<p class="text-slate-600 text-lg mb-10 leading-relaxed uppercase tracking-widest text-sm">Sign up for early access to limited monochrome drops.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-slate-100 border-slate-200 text-black focus:ring-1 focus:ring-black focus:border-black px-6 py-4 text-sm font-bold tracking-widest placeholder:text-slate-400" placeholder="YOUR@EMAIL.COM" type="email"/>
+<button class="bg-black text-white px-10 py-4 font-bold uppercase tracking-widest text-sm hover:bg-slate-800 transition-colors">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-light border-t border-white/10 pt-20 pb-10">
+<div class="mx-auto max-w-7xl px-6 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="bg-white p-1">
+<span class="material-symbols-outlined text-black text-xl">grid_view</span>
+</div>
+<h2 class="text-lg font-extrabold tracking-tighter text-white uppercase">The Baws</h2>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        The definitive destination for high-end monochrome fashion curated by ffool store.
+                    </p>
+<div class="flex gap-4">
+<a class="h-10 w-10 flex items-center justify-center rounded-full bg-white/10 text-white hover:bg-white hover:text-black transition-all" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+<a class="h-10 w-10 flex items-center justify-center rounded-full bg-white/10 text-white hover:bg-white hover:text-black transition-all" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-xs font-black uppercase tracking-[0.3em] text-white mb-8">Shop</h4>
+<ul class="space-y-4">
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">New Arrivals</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Bestsellers</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Accessories</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-black uppercase tracking-[0.3em] text-white mb-8">Support</h4>
+<ul class="space-y-4">
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Shipping Policy</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">Contact Us</a></li>
+<li><a class="text-sm font-medium text-slate-400 hover:text-white transition-colors uppercase tracking-widest" href="#">FAQs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-black uppercase tracking-[0.3em] text-white mb-8">Contact</h4>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-sm font-medium text-slate-400 uppercase tracking-widest">
+<span class="material-symbols-outlined text-lg">mail</span>
+                            hello@thebaws.store
+                        </li>
+<li class="flex items-center gap-3 text-sm font-medium text-slate-400 uppercase tracking-widest">
+<span class="material-symbols-outlined text-lg">call</span>
+                            +1 (888) BAWS-FFL
+                        </li>
+<li class="flex items-start gap-3 text-sm font-medium text-slate-400 uppercase tracking-widest">
+<span class="material-symbols-outlined text-lg">location_on</span>
+                            808 Monochrome Ave,<br/>NYC 10012
+                        </li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between pt-10 border-t border-white/5 gap-4">
+<p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">
+                    © 2024 THE BAWS. All Rights Reserved. Powered by ffool.
+                </p>
+<div class="flex gap-8">
+<a class="text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
